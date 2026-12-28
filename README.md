@@ -54,8 +54,7 @@ including security scripts, lab exercises, and technical write-ups.
 
 ## 📜 Certifications & Training
 
-Currently focused on strengthening my practical cybersecurity
-foundations. Completed certifications will be listed here.
+COMPTIA SECURITY+ , PNPT IN PROGRESS
 
 ## 🔐 My Principles
 
