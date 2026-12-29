@@ -54,7 +54,7 @@ including security scripts, lab exercises, and technical write-ups.
 
 ## 📜 Certifications & Training
 
-COMPTIA SECURITY+ , PNPT IN PROGRESS
+CompTIA Security+ (SY0-701), June 2026" and "PNPT (in preparation)
 
 ## 🔐 My Principles
 
