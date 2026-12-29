@@ -47,10 +47,10 @@ security research, scripting, and documented projects.
 
 ## 📂 Projects
 
-I'm preparing my first public cybersecurity projects.
+### [PhishGuard](https://github.com/towseefahmad/PhishGuard)
+Machine-learning-assisted phishing URL detection and risk analysis tool.
 
-This section will grow as I build and document practical work,
-including security scripts, lab exercises, and technical write-ups.
+**Built with:** Python
 
 ## 📜 Certifications & Training
 
